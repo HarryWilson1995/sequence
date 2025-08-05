@@ -3,6 +3,7 @@ class Round:
     minimumHandLength = ""
     number = ""
     firstPlayer = ""
+    discardPile = []
     def __init__(self, number):
         if self.number == 0:
             self.minimumPlay = 1
